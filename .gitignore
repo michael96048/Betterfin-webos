@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-ipk/
+*.ipk
+.DS_Store
+playwright-report/
+test-results/
+coverage/
+.vite/
+*.log
+scripts/sample.mp4

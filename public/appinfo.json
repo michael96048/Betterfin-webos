@@ -1,0 +1,18 @@
+{
+  "id": "org.betterfin.webos",
+  "version": "0.1.0",
+  "vendor": "Betterfin",
+  "type": "web",
+  "main": "index.html",
+  "title": "Betterfin",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "splashBackground": "splash.png",
+  "bgColor": "#000000",
+  "iconColor": "#000000",
+  "resolution": "1920x1080",
+  "appDescription": "Independent unofficial client for self-hosted media servers compatible with Jellyfin.",
+  "disableBackHistoryAPI": true,
+  "handlesRelaunch": true,
+  "requiredACG": []
+}
